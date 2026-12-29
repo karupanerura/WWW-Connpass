@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/WWW-Connpass/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/WWW-Connpass/actions)
 # NAME
 
 WWW::Connpass - browser for connpass(R)
